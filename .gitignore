@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Raw datasets (never redistribute; users download per data/*.md)
+data/raw/
+*.parquet
+*.npz
+work_tsv/*.parquet
+work_27k/*.parquet
+work_tsv/*.npz
+work_27k/*.npz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

@@ -1,0 +1,68 @@
+{
+  "args": {
+    "seed": 0,
+    "epochs": 15,
+    "implant": 0.25,
+    "heads": "PUM",
+    "feat_cpu": false
+  },
+  "heads": [
+    "PUM"
+  ],
+  "implant": 0.25,
+  "capture_auroc": {
+    "PUM": 0.5705800905046319
+  },
+  "glob_info": {
+    "PUM": {
+      "global_weights": [
+        0.3092881739139557,
+        0.34812942147254944,
+        0.34258267283439636
+      ],
+      "global_best_idx": 1,
+      "n_conflict": 2447,
+      "alpha_user_std": [
+        0.0640999972820282,
+        0.06539999693632126,
+        0.05889999866485596
+      ]
+    }
+  },
+  "metrics": {
+    "BPR": {
+      "pair_acc": 0.5740124583244324,
+      "ndcg": 0.11193826167391686,
+      "recall": 0.2617719529703931,
+      "conflict_pair_acc": NaN,
+      "n_conflict": 0
+    },
+    "GM": {
+      "pair_acc": 0.5853042006492615,
+      "ndcg": 0.11375568630195136,
+      "recall": 0.27274843816693184,
+      "conflict_pair_acc": NaN,
+      "n_conflict": 0
+    },
+    "PUM-real": {
+      "pair_acc": 0.5870358347892761,
+      "ndcg": 0.11452947959013472,
+      "recall": 0.2743102712351092,
+      "conflict_pair_acc": 0.5818416476249695,
+      "n_conflict": 1904
+    },
+    "PUM-shuf": {
+      "pair_acc": 0.5835056900978088,
+      "ndcg": 0.11392709653164372,
+      "recall": 0.2739717123898956,
+      "conflict_pair_acc": 0.5780373811721802,
+      "n_conflict": 1904.0
+    }
+  },
+  "contrasts": {
+    "GM_minus_BPR": 0.011291742324829102,
+    "PUM_minus_GM": 0.0017316341400146484,
+    "PUMreal_minus_PUMshuf": 0.003530144691467285,
+    "conflict_PUMreal_minus_PUMshuf": 0.0038042664527893066
+  }
+}

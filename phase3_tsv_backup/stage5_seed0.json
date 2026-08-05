@@ -1,0 +1,226 @@
+{
+  "args": {
+    "seed": 0,
+    "epochs": 15,
+    "implant": 0.0,
+    "heads": "PUM,ATT,MWN,GUIDER,ATTd,MWNd",
+    "feat_cpu": false
+  },
+  "heads": [
+    "PUM",
+    "ATT",
+    "MWN",
+    "GUIDER",
+    "ATTd",
+    "MWNd"
+  ],
+  "implant": 0.0,
+  "capture_auroc": {},
+  "glob_info": {
+    "PUM": {
+      "global_weights": [
+        0.2939433157444,
+        0.36016175150871277,
+        0.3458951413631439
+      ],
+      "global_best_idx": 1,
+      "n_conflict": 2173,
+      "alpha_user_std": [
+        0.05429999902844429,
+        0.061500001698732376,
+        0.05620000138878822
+      ]
+    },
+    "ATT": {
+      "global_weights": [
+        0.1262485682964325,
+        0.6060828566551208,
+        0.2676689028739929
+      ],
+      "global_best_idx": 1,
+      "n_conflict": 1539,
+      "alpha_user_std": [
+        0.28459998965263367,
+        0.39890000224113464,
+        0.328000009059906
+      ]
+    },
+    "MWN": {
+      "global_weights": [
+        3.0074037567828782e-05,
+        0.6619192361831665,
+        0.3380509316921234
+      ],
+      "global_best_idx": 1,
+      "n_conflict": 1387,
+      "alpha_user_std": [
+        0.0,
+        0.4569999873638153,
+        0.4569999873638153
+      ]
+    },
+    "GUIDER": {
+      "global_weights": [
+        0.17493413388729095,
+        0.47422730922698975,
+        0.350838840007782
+      ],
+      "global_best_idx": 1,
+      "n_conflict": 2004,
+      "alpha_user_std": [
+        0.23330000042915344,
+        0.3571000099182129,
+        0.33399999141693115
+      ]
+    },
+    "ATTd": {
+      "global_weights": [
+        0.10199599713087082,
+        0.5447057485580444,
+        0.35329726338386536
+      ],
+      "global_best_idx": 1,
+      "n_conflict": 1821,
+      "alpha_user_std": [
+        0.2524999976158142,
+        0.45840001106262207,
+        0.4357999861240387
+      ]
+    },
+    "MWNd": {
+      "global_weights": [
+        0.0006681465893052518,
+        0.6113132834434509,
+        0.38801801204681396
+      ],
+      "global_best_idx": 1,
+      "n_conflict": 1586,
+      "alpha_user_std": [
+        0.009100000374019146,
+        0.482699990272522,
+        0.482699990272522
+      ]
+    }
+  },
+  "metrics": {
+    "BPR": {
+      "pair_acc": 0.5859881043434143,
+      "ndcg": 0.1370568468173259,
+      "recall": 0.28301676302821,
+      "conflict_pair_acc": NaN,
+      "n_conflict": 0
+    },
+    "GM": {
+      "pair_acc": 0.6060543060302734,
+      "ndcg": 0.13482168343157483,
+      "recall": 0.29637480113305653,
+      "conflict_pair_acc": NaN,
+      "n_conflict": 0
+    },
+    "PUM-real": {
+      "pair_acc": 0.6102595925331116,
+      "ndcg": 0.13297799577727246,
+      "recall": 0.2915874432501649,
+      "conflict_pair_acc": 0.5974802374839783,
+      "n_conflict": 1697
+    },
+    "PUM-shuf": {
+      "pair_acc": 0.6066974520683288,
+      "ndcg": 0.1325033330670654,
+      "recall": 0.29180668192930037,
+      "conflict_pair_acc": 0.5931294798851013,
+      "n_conflict": 1697.0
+    },
+    "ATT-real": {
+      "pair_acc": 0.6138052344322205,
+      "ndcg": 0.1297604531739655,
+      "recall": 0.29133522176089405,
+      "conflict_pair_acc": 0.6002458333969116,
+      "n_conflict": 1179
+    },
+    "ATT-shuf": {
+      "pair_acc": 0.5970286369323731,
+      "ndcg": 0.1269101242026601,
+      "recall": 0.28521206006751776,
+      "conflict_pair_acc": 0.5698179721832275,
+      "n_conflict": 1179.0
+    },
+    "MWN-real": {
+      "pair_acc": 0.6079605221748352,
+      "ndcg": 0.12718845029283432,
+      "recall": 0.2847532109735749,
+      "conflict_pair_acc": 0.612456738948822,
+      "n_conflict": 1103
+    },
+    "MWN-shuf": {
+      "pair_acc": 0.5949342370033264,
+      "ndcg": 0.12379818678390556,
+      "recall": 0.279656396725001,
+      "conflict_pair_acc": 0.5845132946968079,
+      "n_conflict": 1103.0
+    },
+    "GUIDER-real": {
+      "pair_acc": 0.6041189432144165,
+      "ndcg": 0.1294470630573477,
+      "recall": 0.28911858290326337,
+      "conflict_pair_acc": 0.5932953953742981,
+      "n_conflict": 1556
+    },
+    "GUIDER-shuf": {
+      "pair_acc": 0.5958461046218873,
+      "ndcg": 0.12643053438500088,
+      "recall": 0.28468530518800195,
+      "conflict_pair_acc": 0.5861069560050964,
+      "n_conflict": 1556.0
+    },
+    "ATTd-real": {
+      "pair_acc": 0.5965960025787354,
+      "ndcg": 0.1279651579785169,
+      "recall": 0.28542256800279386,
+      "conflict_pair_acc": 0.5808051824569702,
+      "n_conflict": 1417
+    },
+    "ATTd-shuf": {
+      "pair_acc": 0.5989455223083496,
+      "ndcg": 0.12478120902431108,
+      "recall": 0.283133172946335,
+      "conflict_pair_acc": 0.5920455455780029,
+      "n_conflict": 1417.0
+    },
+    "MWNd-real": {
+      "pair_acc": 0.6020381450653076,
+      "ndcg": 0.12783250377950842,
+      "recall": 0.28408385394435604,
+      "conflict_pair_acc": 0.5921565890312195,
+      "n_conflict": 1238
+    },
+    "MWNd-shuf": {
+      "pair_acc": 0.59638352394104,
+      "ndcg": 0.12431566128135405,
+      "recall": 0.28211749641069417,
+      "conflict_pair_acc": 0.5872076034545899,
+      "n_conflict": 1238.0
+    }
+  },
+  "contrasts": {
+    "GM_minus_BPR": 0.02006620168685913,
+    "PUM_minus_GM": 0.004205286502838135,
+    "PUMreal_minus_PUMshuf": 0.0035621404647827593,
+    "conflict_PUMreal_minus_PUMshuf": 0.004350757598876931,
+    "ATT_minus_GM": 0.0077509284019470215,
+    "ATTreal_minus_ATTshuf": 0.01677659749984739,
+    "conflict_ATTreal_minus_ATTshuf": 0.030427861213684126,
+    "MWN_minus_GM": 0.0019062161445617676,
+    "MWNreal_minus_MWNshuf": 0.013026285171508833,
+    "conflict_MWNreal_minus_MWNshuf": 0.027943444252014116,
+    "GUIDER_minus_GM": -0.0019353628158569336,
+    "GUIDERreal_minus_GUIDERshuf": 0.008272838592529252,
+    "conflict_GUIDERreal_minus_GUIDERshuf": 0.00718843936920166,
+    "ATTd_minus_GM": -0.009458303451538086,
+    "ATTdreal_minus_ATTdshuf": -0.00234951972961428,
+    "conflict_ATTdreal_minus_ATTdshuf": -0.011240363121032715,
+    "MWNd_minus_GM": -0.00401616096496582,
+    "MWNdreal_minus_MWNdshuf": 0.0056546211242676225,
+    "conflict_MWNdreal_minus_MWNdshuf": 0.004948985576629594
+  }
+}
