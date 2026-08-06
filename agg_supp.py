@@ -3,7 +3,7 @@
 import json, glob, math
 import numpy as np
 
-ROOT = "."
+ROOT = "results"
 
 def t_one(xs):
     xs = np.array(xs, float)

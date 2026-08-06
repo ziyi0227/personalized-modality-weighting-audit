@@ -12,6 +12,7 @@ import json, glob, os, numpy as np
 from scipy import stats
 
 ROOT = "."
+DATA = "results"
 OUT = os.path.join(ROOT, "figs"); os.makedirs(OUT, exist_ok=True)
 HEADS = ["PUM", "ATT", "MWN", "GUIDER", "ATTd", "MWNd"]
 METS = ["pair_acc", "ndcg", "recall"]
@@ -64,20 +65,20 @@ def dose_series():
     xs = [0.25, 0.5, 0.75, 1.0]
     auroc, rs = [], []
     for a in xs:
-        f = f"{ROOT}/work_tsv/stage5_seed0_implant{a if a!=0.5 and a!=1.0 else str(a)}.json"
+        f = f"{DATA}/work_tsv/stage5_seed0_implant{a if a!=0.5 and a!=1.0 else str(a)}.json"
         # file names are 0.25 / 0.5 / 0.75 / 1.0
         fn = {0.25: "0.25", 0.5: "0.5", 0.75: "0.75", 1.0: "1.0"}[a]
-        d = json.load(open(f"{ROOT}/work_tsv/stage5_seed0_implant{fn}.json"))
+        d = json.load(open(f"{DATA}/work_tsv/stage5_seed0_implant{fn}.json"))
         cap = d["capture_auroc"]
         cap = cap["PUM"] if isinstance(cap, dict) else float(cap)
         auroc.append(cap)
         rs.append(d["contrasts"]["PUMreal_minus_PUMshuf"])
     return xs, auroc, rs
 
-TSV = summarize("TSV", f"{ROOT}/phase3_tsv_backup/stage5_seed*.json")
-K27 = summarize("27K", f"{ROOT}/work_27k/stage5_seed*.json")
-ML  = summarize("ML",  f"{ROOT}/phase3_microlens_backup/stage5_seed*.json")
-AB  = summarize("AB",  f"{ROOT}/phase3_amazon_baby_backup/stage5_seed*.json")
+TSV = summarize("TSV", f"{DATA}/phase3_tsv_backup/stage5_seed*.json")
+K27 = summarize("27K", f"{DATA}/work_27k/stage5_seed*.json")
+ML  = summarize("ML",  f"{DATA}/phase3_microlens_backup/stage5_seed*.json")
+AB  = summarize("AB",  f"{DATA}/phase3_amazon_baby_backup/stage5_seed*.json")
 dx, dauroc, drs = dose_series()
 
 json.dump({"TSV": TSV, "27K": K27, "ML": ML, "AB": AB,

@@ -10,7 +10,7 @@ Star semantics: q<.001 ***, q<.01 **, q<.05 * (T2/T3); T1 uses raw p at the same
 thresholds. Data source is the stable backup, matching the paper tables exactly."""
 import json, glob, numpy as np
 from scipy import stats
-ROOT = "."
+ROOT = "results"
 HEADS = ["PUM", "ATT", "MWN", "GUIDER", "ATTd", "MWNd"]
 METS = ["pair_acc", "ndcg", "recall"]
 SRC = {"TSV": f"{ROOT}/phase3_tsv_backup/stage5_seed*.json",
