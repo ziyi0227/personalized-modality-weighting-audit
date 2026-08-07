@@ -2,7 +2,7 @@
 
 **A Controlled Audit of Per-User Weighting Claims in Multimodal Recommenders**
 
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.05655-b31b1b.svg)](https://arxiv.org/abs/2608.05655)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
 
@@ -113,13 +113,12 @@ Batch scripts for the full seed sweeps are in `scripts/`.
 
 ## Citation
 
-<!-- TODO(arXiv): 拿到 arXiv 编号后补全 eprint 字段 + 上方 badge 链接 -->
 ```bibtex
 @misc{zheng2026personalized,
   title  = {Is Personalized Modality Weighting Actually Personalized? A Controlled Audit of Per-User Weighting Claims in Multimodal Recommenders},
   author = {Zheng, Jingyuan and Zhang, Xin and Gu, Yang and Wang, Dongjing and Wang, Yuxiang and Shen, Xudong and Zhang, Haiping and Li, Youhuizi and Yu, Dongjin},
   year   = {2026},
-  eprint = {XXXX.XXXXX},
+  eprint = {2608.05655},
   archivePrefix = {arXiv},
   primaryClass  = {cs.IR}
 }
