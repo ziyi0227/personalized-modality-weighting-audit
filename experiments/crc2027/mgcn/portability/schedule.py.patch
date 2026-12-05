@@ -1,0 +1,28 @@
+--- recorded/schedule.py
++++ portable/schedule.py
+@@ -55,19 +55,21 @@
+         writer=csv.DictWriter(f,fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)
+ 
+ def main():
++    gpus=[int(x) for x in os.environ['CRC_GPUS'].split(',')]
++    assert len(gpus)==2 and gpus[0]!=gpus[1], 'Set CRC_GPUS to two distinct GPU IDs'
+     lock=(ROOT/'queue.lock').open('w'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+     assert json.loads((ROOT/'preflight'/'report.json').read_text())['status']=='passed'
+-    started=time.time(); write(ROOT/'queue_status.json',{'state':'tuning','pid':os.getpid(),'started':started,'gpus':[0,1],'planned_fits':16})
++    started=time.time(); write(ROOT/'queue_status.json',{'state':'tuning','pid':os.getpid(),'started':started,'gpus':gpus,'planned_fits':16})
+     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+-        futures={a:pool.submit(tune,a,g) for a,g in [('real',0),('global',1)]}
++        futures={a:pool.submit(tune,a,g) for a,g in [('real',gpus[0]),('global',gpus[1])]}
+         tuned={a:f.result() for a,f in futures.items()}
+     selected={a:max(v,key=lambda x:x['best_validation']['author_rounded']['recall@20']) for a,v in tuned.items()}
+     assert all(not x['test_accessed'] for values in tuned.values() for x in values)
+     write(ROOT/'validation_selection.json',{'selection':'max validation Recall@20, author precision; ties earliest candidate','test_used':False,
+         'selected':{a:{'cl_loss':x['cl_loss'],'validation':x['best_validation'],'job':x['job']} for a,x in selected.items()},'all_tuning_results':tuned})
+-    write(ROOT/'queue_status.json',{'state':'formal','pid':os.getpid(),'started':started,'gpus':[0,1],'completed_tuning_fits':6,'formal_fits':10})
++    write(ROOT/'queue_status.json',{'state':'formal','pid':os.getpid(),'started':started,'gpus':gpus,'completed_tuning_fits':6,'formal_fits':10})
+     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+-        futures={a:pool.submit(formal,a,g,selected[a]['cl_loss']) for a,g in [('real',0),('global',1)]}
++        futures={a:pool.submit(formal,a,g,selected[a]['cl_loss']) for a,g in [('real',gpus[0]),('global',gpus[1])]}
+         results={a:f.result() for a,f in futures.items()}
+     summarize(results)
+     write(ROOT/'queue_status.json',{'state':'completed','pid':os.getpid(),'started':started,'finished':time.time(),'fits':16,'shuffle_evaluations':100})

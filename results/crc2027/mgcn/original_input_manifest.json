@@ -1,0 +1,100 @@
+{
+  "upstream_commit": "c187ee85b68a3275c97ce730361940db11690072",
+  "dataset_source": "Existing FREEDOM released Baby package; not byte-verified against MGCN author download",
+  "data_path": "<local-path>",
+  "files": {
+    "baby.inter": {
+      "path": "<local-path>",
+      "sha256": "e0abb033ea5cc538bb2becd8c3dc50b619f28f7974ba61f5ed11ce27cf405940",
+      "bytes": 4362239
+    },
+    "image_feat.npy": {
+      "path": "<local-path>",
+      "sha256": "36c3be592b98506189a7d5de71b21577cf626f0293b539d861534673b3e9fd70",
+      "bytes": 231014528
+    },
+    "text_feat.npy": {
+      "path": "<local-path>",
+      "sha256": "6667f2ad655c9ecc97cb3383f58988864ef51ec0b39c158b15986c66769f2dc4",
+      "bytes": 10828928
+    }
+  },
+  "splits": {
+    "0": {
+      "raw_rows": 118551,
+      "rows": 118551,
+      "users": 19445,
+      "items": 7047,
+      "removed_cold_rows": 0
+    },
+    "1": {
+      "raw_rows": 20559,
+      "rows": 20559,
+      "users": 19445,
+      "items": 5483,
+      "removed_cold_rows": 0
+    },
+    "2": {
+      "raw_rows": 21682,
+      "rows": 21682,
+      "users": 19445,
+      "items": 5549,
+      "removed_cold_rows": 0
+    }
+  },
+  "features": {
+    "image_feat.npy": {
+      "shape": [
+        7050,
+        4096
+      ],
+      "dtype": "float64",
+      "finite": true,
+      "zero_rows": 0
+    },
+    "text_feat.npy": {
+      "shape": [
+        7050,
+        384
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "zero_rows": 0
+    }
+  },
+  "cache_key": "eb6cd1a1947124b2e38d",
+  "runtime": {
+    "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:31:56) [GCC 14.3.0]",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "torch": "2.11.0+cu128",
+    "scipy": "1.15.3"
+  },
+  "plan": {
+    "tuning_seed": 100,
+    "cl_candidates": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "formal_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "permutations": 20,
+    "fit_count": 16,
+    "validation_metric": "Recall@20, author 4-decimal precision",
+    "test_mask": "train positives only",
+    "fuser_scope": "user common weights and both preference vector gates",
+    "new_global_parameters": 130,
+    "report_metrics": [
+      "Recall@20",
+      "NDCG@20"
+    ],
+    "result_direction_requirement": null
+  }
+}

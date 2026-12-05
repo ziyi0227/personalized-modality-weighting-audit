@@ -1,0 +1,84 @@
+{
+  "status": "frozen",
+  "source": {
+    "features.npz": {
+      "path": "<local-path>",
+      "sha256": "aaeb384818b03f86e4a18d487c6fb362a27d6f90c1572c6b4ffd1ec7b4125cd7"
+    },
+    "log.parquet": {
+      "path": "<local-path>",
+      "sha256": "77624aced0931e9a3257b983622929303e0076deb9217edd29d8d6a0a4b4fb3e"
+    },
+    "meta.json": {
+      "path": "<local-path>",
+      "sha256": "a5792e615073e9232fabf1c4db1382d9d926fb4da5584e87d157c33f42fa1ffb"
+    }
+  },
+  "n_users": 4648,
+  "n_items": 26461,
+  "train_pairs": 421633,
+  "test_pairs": 206168,
+  "directed_adjacency_entries_before_coalescing": 843266,
+  "unique_user_winner_edges": 27858,
+  "n_training_users": 4099,
+  "n_no_training_users": 549,
+  "graph": "Two-hop symmetric normalization; original pair-winner multigraph preserved, no deduplication.",
+  "permutation": "Historical pd.value_counts/rank(first)/qcut deciles; zero-training users remain group 0; RNG777+seed.",
+  "plan": {
+    "heads": [
+      "BPR",
+      "GM",
+      "ATT",
+      "MWN"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "epochs": 15,
+    "batch_size": 8192,
+    "dimension": 64,
+    "lr": 0.01,
+    "wd": 1e-06,
+    "shuffle_per_head_seed": 20,
+    "fits": 20,
+    "shuffle_evaluations": 200,
+    "metrics": [
+      "PairAcc"
+    ]
+  },
+  "data_files": {
+    "activity.npy": "f88377b850eff85fd06c464bd9f8fc4713ccc8c99478fd38e06111637b727602",
+    "features.npz": "d4ad5920d289354b8a5306c3d3d62064f714fe3860cee60120f2ab78e4ab65cd",
+    "item_ids.npy": "415a9010b4f2e601948b373745137428735246570613a4c35934166e6c68cd28",
+    "permutations_s0.npy": "3bca81c43e3d3b6ec163a5b078db54c5fec6fa6af27c3547f92cb528933dd5ed",
+    "permutations_s1.npy": "2a55da4a741ac83b3d8c255076c28650ec3ce0f153bf54525b677867f9cdaf37",
+    "permutations_s2.npy": "989ba733ca4c2af4eaf0af6ca16cda6d1fbaf589cc348dc9fcd38653ddc7edfa",
+    "permutations_s3.npy": "f69f397ef3e2e8e5f59093931fc7b4a6b7d3cdda728c32ace365e982b53d407c",
+    "permutations_s4.npy": "b1675181ab173422c527a1821c6e9694401bb8799afcfaaa3471d4d6647d4629",
+    "test.npy": "db29260ada3289f06dc2e6c00564960871d9572ade2a89c334da7106b7030066",
+    "train.npy": "249287130b1f2b9cccef612781905297b7000fbd309323fcd6d96b05cc1beaef",
+    "train_pair_counts.npy": "0ba7b05490e9208b55b1469fc1cc56948c98b17bce8346c199e9c8fffee982ed"
+  },
+  "provenance": {
+    "git_commit": "7c35ae22cccf18ebe2abe88f155c3b47b15e2b3b",
+    "current_sha256": "9fcde50830ea6038e8729c25ff78077fa4215845403a98e7d69bdf430ca92678",
+    "git_sha256": "9fcde50830ea6038e8729c25ff78077fa4215845403a98e7d69bdf430ca92678",
+    "pre_migration_sha256": "9fcde50830ea6038e8729c25ff78077fa4215845403a98e7d69bdf430ca92678",
+    "pyc_header": {
+      "flags": 0,
+      "source_mtime": 1784805371,
+      "source_size": 8754,
+      "matches_current_source_metadata": true
+    },
+    "scope": "Three source snapshots agree; old result JSON did not save a runtime code hash."
+  },
+  "runtime": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  }
+}

@@ -1,0 +1,11 @@
+--- historical/stage5_lgcn.py
++++ corrected/stage5_lgcn.py
+@@ -24,8 +24,6 @@
+     deg = torch.zeros(N)
+     deg.scatter_add_(0, u, torch.ones(len(u)))
+     deg.scatter_add_(0, v, torch.ones(len(v)))
+-    deg.scatter_add_(0, v, torch.ones(len(v)))
+-    deg.scatter_add_(0, u, torch.ones(len(u)))
+     deg = deg.clamp(min=1).pow(-0.5)
+     rows = torch.cat([u, v])
+     cols = torch.cat([v, u])

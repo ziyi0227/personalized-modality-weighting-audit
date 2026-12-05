@@ -1,0 +1,35 @@
+{
+  "job": "E1_tune_real_cl0.01_s100",
+  "arm": "real",
+  "seed": 100,
+  "cl_loss": 0.01,
+  "phase": "tune",
+  "best_epoch": 34,
+  "best_validation": {
+    "raw": {
+      "recall@5": 0.03849722660985196,
+      "recall@10": 0.06124318897011106,
+      "recall@20": 0.09297297628231031,
+      "recall@50": 0.15393282640904132,
+      "ndcg@5": 0.026109074588992826,
+      "ndcg@10": 0.033466281833479286,
+      "ndcg@20": 0.04154100035586713,
+      "ndcg@50": 0.05373526852509556
+    },
+    "author_rounded": {
+      "recall@5": 0.0385,
+      "recall@10": 0.0612,
+      "recall@20": 0.093,
+      "recall@50": 0.1539,
+      "ndcg@5": 0.0261,
+      "ndcg@10": 0.0335,
+      "ndcg@20": 0.0415,
+      "ndcg@50": 0.0537
+    },
+    "users": 19445
+  },
+  "common_initialization_sha256": "00e197bf548bbeaccdcb1c4c359bbea76645c345e4a90fd717014f1c8d5d5213",
+  "test_accessed": false,
+  "elapsed_seconds": 408.0668275356293,
+  "gpu_peak_memory_bytes": 737398784
+}

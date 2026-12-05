@@ -1,0 +1,18 @@
+{
+  "condition": "H",
+  "arm": "PUM",
+  "seed": 2,
+  "generation_seed": 0,
+  "epochs": 15,
+  "batch_size": 8192,
+  "dimension": 64,
+  "optimizer": "Adam",
+  "learning_rate": 0.01,
+  "weight_decay": 1e-06,
+  "common_initialization_sha256": "dadebd30ee422f1ff3e3aee6cb972f5b82989b9d8127029795f55bb3b3b4491b",
+  "model_code_sha256": "8e723e38907d116b580c83d2a834ef898d6cba933fd6e57e4a55c9fcf4aeb80d",
+  "train_pairs": 420032,
+  "test_pairs": 205303,
+  "test_selects_epoch_or_hyperparameters": false,
+  "parameters": 2074454
+}

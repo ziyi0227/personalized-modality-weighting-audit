@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "started": 1792937560.6590197,
+  "auc_tie_handling": true,
+  "conditions": {
+    "N": {
+      "initialization_equal": true,
+      "initial_predictions_equal": true,
+      "batch_order_equal": true,
+      "identity_equal": true,
+      "recipient_scoring_unchanged": true,
+      "checkpoint_reload_equal": true,
+      "training_pairs": 420032,
+      "heldout_pairs": 205303,
+      "index_hashes": [
+        "6916532e17976be3fa89a41cd9875920a9667a8b4696b4983e19e103dba43f91",
+        "3467af855ee8eb0fda86a12ffc70d0afe757e330f310f8561fbc7401e14ca8f4"
+      ]
+    },
+    "H": {
+      "initialization_equal": true,
+      "initial_predictions_equal": true,
+      "batch_order_equal": true,
+      "identity_equal": true,
+      "recipient_scoring_unchanged": true,
+      "checkpoint_reload_equal": true,
+      "training_pairs": 420032,
+      "heldout_pairs": 205303,
+      "index_hashes": [
+        "6916532e17976be3fa89a41cd9875920a9667a8b4696b4983e19e103dba43f91",
+        "3467af855ee8eb0fda86a12ffc70d0afe757e330f310f8561fbc7401e14ca8f4"
+      ]
+    },
+    "Z": {
+      "initialization_equal": true,
+      "initial_predictions_equal": true,
+      "batch_order_equal": true,
+      "identity_equal": true,
+      "recipient_scoring_unchanged": true,
+      "checkpoint_reload_equal": true,
+      "training_pairs": 420032,
+      "heldout_pairs": 205303,
+      "index_hashes": [
+        "6916532e17976be3fa89a41cd9875920a9667a8b4696b4983e19e103dba43f91",
+        "3467af855ee8eb0fda86a12ffc70d0afe757e330f310f8561fbc7401e14ca8f4"
+      ]
+    }
+  },
+  "legacy_training_max_abs_error": 0.0,
+  "finished": 1792937567.8136284,
+  "test_metrics_used": false,
+  "code_sha256": {
+    "code/stage1.py": "f9f4868b9aa8ebbc883f753c75888b1959c32df9e772989149863e727cf09cef",
+    "code/stage5.py": "8e723e38907d116b580c83d2a834ef898d6cba933fd6e57e4a55c9fcf4aeb80d",
+    "prepare.py": "4e4bf8b5ca5c29823f0b2f09dffe9e8b361d4591b004b7ae20c54dcb1c126e18",
+    "experiment.py": "f41619474aeaadbb9e2d44a807c39c7fa512f7f968f49764999a09fcd8975094",
+    "schedule.py": "59d673bb003255bb09230ac25b45376898bebada80388f5347de79e0940cdae5"
+  }
+}

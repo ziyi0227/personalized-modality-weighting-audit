@@ -1,0 +1,25 @@
+{
+  "real": {
+    "pair_acc": 0.7120012859042488,
+    "n_pairs": 205303,
+    "correct": 146176,
+    "ties": 0,
+    "training_users": {
+      "pairs": 194061,
+      "pair_acc": 0.7181453254389084
+    },
+    "no_training_users": {
+      "pairs": 11242,
+      "pair_acc": 0.6059420032022772
+    }
+  },
+  "capture_auroc": null,
+  "capture_users": null,
+  "shuffle": [],
+  "condition": "H",
+  "arm": "GM",
+  "seed": 0,
+  "generation_seed": 0,
+  "common_initialization_sha256": "16d573c8c7f499a575fd9c980c5a6727aae45aefef46fdd17ed371b9b1a5ee25",
+  "elapsed_seconds": 16.009193420410156
+}

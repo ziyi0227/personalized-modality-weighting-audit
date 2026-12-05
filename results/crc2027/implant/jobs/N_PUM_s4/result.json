@@ -1,0 +1,146 @@
+{
+  "real": {
+    "pair_acc": 0.6071854770753472,
+    "n_pairs": 205303,
+    "correct": 124657,
+    "ties": 0,
+    "training_users": {
+      "pairs": 194061,
+      "pair_acc": 0.6057631363334209
+    },
+    "no_training_users": {
+      "pairs": 11242,
+      "pair_acc": 0.6317381248888099
+    }
+  },
+  "capture_auroc": null,
+  "capture_users": null,
+  "shuffle": [
+    {
+      "pair_acc": 0.6054952923240284,
+      "n_pairs": 205303,
+      "correct": 124310,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6070685766890888,
+      "n_pairs": 205303,
+      "correct": 124633,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6079794255320186,
+      "n_pairs": 205303,
+      "correct": 124820,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6071757353764923,
+      "n_pairs": 205303,
+      "correct": 124655,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6085298315173183,
+      "n_pairs": 205303,
+      "correct": 124933,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6077748498560664,
+      "n_pairs": 205303,
+      "correct": 124778,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.605456325528609,
+      "n_pairs": 205303,
+      "correct": 124302,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6108288724470661,
+      "n_pairs": 205303,
+      "correct": 125405,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6070149973453871,
+      "n_pairs": 205303,
+      "correct": 124622,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6076676911686629,
+      "n_pairs": 205303,
+      "correct": 124756,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6076774328675177,
+      "n_pairs": 205303,
+      "correct": 124758,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6063866577692484,
+      "n_pairs": 205303,
+      "correct": 124493,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.60716112282821,
+      "n_pairs": 205303,
+      "correct": 124652,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.605524517420593,
+      "n_pairs": 205303,
+      "correct": 124316,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6041850338280492,
+      "n_pairs": 205303,
+      "correct": 124041,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.60894385371865,
+      "n_pairs": 205303,
+      "correct": 125018,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6047208272650667,
+      "n_pairs": 205303,
+      "correct": 124151,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6072877649133233,
+      "n_pairs": 205303,
+      "correct": 124678,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.6070685766890888,
+      "n_pairs": 205303,
+      "correct": 124633,
+      "ties": 0
+    },
+    {
+      "pair_acc": 0.603132930351724,
+      "n_pairs": 205303,
+      "correct": 123825,
+      "ties": 0
+    }
+  ],
+  "condition": "N",
+  "arm": "PUM",
+  "seed": 4,
+  "generation_seed": 0,
+  "common_initialization_sha256": "e82914ceaad83e1b857453f155909b58b4e4036de71e9863627b50fa366d01c7",
+  "elapsed_seconds": 20.106900691986084
+}

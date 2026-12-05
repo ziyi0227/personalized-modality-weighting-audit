@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/demonph10/MGCN.git",
+  "commit": "c187ee85b68a3275c97ce730361940db11690072",
+  "source_sha256": {
+    "src/main.py": "f3fd5e2039b41e9547b495fa24b587adb5673fb7ddb66e93dc633cbee1e22b87",
+    "src/common/abstract_recommender.py": "89f564d53922ca373b75ab5774faa2c48d48375e2737e4e524e7aaf51c29c897",
+    "src/common/init.py": "a0498d91afb48a2a2b44bd331abb3c8e0ad6b6240f853624f63aa2307cb78c1a",
+    "src/common/loss.py": "0a49729a46f85676a37206c848f2c2b781b1547f09ef00fca257a8f93cc7d063",
+    "src/common/trainer.py": "24a86a7a0dba53a09a7bd916551a8e45386d8db69c4091dfab2e204e078a405f",
+    "src/configs/overall.yaml": "fc92b501544c4b661b3c38524fba22c2c547394a0dd1010d629670a602675ea1",
+    "src/configs/dataset/baby.yaml": "c53fa19267d772cd289bb33a3cb784b39f05df7c7deca7692a565d3ba0e68b98",
+    "src/configs/dataset/clothing.yaml": "c996875643483e1f4eb62a13631599b228a03e40b3ea7d39a8d01c78a1b76da8",
+    "src/configs/dataset/sports.yaml": "f704581850a41f2a5eb2d101e4f8e7654403e3c701ee06e86242cce9c8af6e45",
+    "src/configs/model/MGCN.yaml": "bc220b5075f354e40f8197f9a6b035ed40243825309b248ac406d50a443729d6",
+    "src/models/mgcn.py": "f98455e0545ec8f60e40b9612a52a31b87f33d2217faa46353fa5fb32801fad7",
+    "src/utils/configurator.py": "f7727bec994b29391252638854619457785cb77ff3e9e4a65587201deb8e0f96",
+    "src/utils/dataloader.py": "a61c66cb6f49668f3bb3131049d7b64908e6a35944825daa87980e15d275c865",
+    "src/utils/dataset.py": "6ff5777c7e09b62d3d4b84660d2660db74e7aad0de7747a49f0634bb4d96732c",
+    "src/utils/data_utils.py": "7aad1f06787d7141a4a5b4166a8e50c2f5f2707fc1f41070d32246831cae9869",
+    "src/utils/logger.py": "26254f047092a13bbdbf1c83d4353d91cc1447931bdbadf6e203b02b888db4d5",
+    "src/utils/metrics.py": "d896c2592f4b020d0260f232724bf23d4ea1e5ceb4c4af4403e7b904be99d180",
+    "src/utils/misc.py": "f68a2bb3f49de7821e9af7937ae75feb2bd92c3a085ad857785d13d573b8fa0d",
+    "src/utils/quick_start.py": "e5941d5d89aebb4220d4b7156491f5368b542fee0b1ef81f5c162825c6106cac",
+    "src/utils/topk_evaluator.py": "015b1df07b0d90864a689a704399bbfaeef8ddcfb3ed5c724487d5d5f3e1759a",
+    "src/utils/utils.py": "bf0a27e1334a37a100357d2c895be4e4c6b8510748978226042d2f52d3d51a31"
+  },
+  "distribution": "Upstream code is not vendored. Use your own checkout at this commit."
+}

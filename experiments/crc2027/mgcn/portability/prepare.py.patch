@@ -1,0 +1,14 @@
+--- recorded/prepare.py
++++ portable/prepare.py
+@@ -1,9 +1,9 @@
+ """Prepare an isolated, traceable MGCN experiment; never starts training."""
+ from pathlib import Path
+-import hashlib, json, subprocess, shutil, sys, platform, difflib
++import hashlib, json, subprocess, shutil, sys, platform, difflib, os
+ 
+ ROOT = Path(__file__).resolve().parent
+-SOURCE = Path('<recorded-baby-directory>')
++SOURCE = Path(os.environ['CRC_DATA_DIR']).resolve()
+ COMMIT = 'c187ee85b68a3275c97ce730361940db11690072'
+ 
+ def digest(p):

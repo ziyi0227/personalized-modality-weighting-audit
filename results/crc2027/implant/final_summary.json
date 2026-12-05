@@ -1,0 +1,297 @@
+{
+  "state": "completed",
+  "fits": 30,
+  "shuffle_evaluations": 300,
+  "generation_seed": 0,
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tests": [
+    {
+      "condition": "N",
+      "contrast": "real_minus_GM",
+      "values_pp": [
+        0.504132915739175,
+        -0.13151293454065627,
+        0.22552032849009196,
+        -0.17096681490285093,
+        -0.14807382259391932
+      ],
+      "mean_pp": 0.05581993443836808,
+      "sd_pp": 0.29911588497501207,
+      "ci95_pp": [
+        -0.31558149122596335,
+        0.4272213601026995
+      ],
+      "p_two_sided": 0.6978922999875227,
+      "q_bh_6_tests": 0.6978922999875227
+    },
+    {
+      "condition": "N",
+      "contrast": "real_minus_shuffle",
+      "values_pp": [
+        0.03543542958455159,
+        0.14678304749564663,
+        0.3593469165087737,
+        0.452988996751158,
+        0.033146130353667314
+      ],
+      "mean_pp": 0.20554010413875945,
+      "sd_pp": 0.1916997419106877,
+      "ci95_pp": [
+        -0.03248656385669518,
+        0.4435667721342141
+      ],
+      "p_two_sided": 0.0745576152651274,
+      "q_bh_6_tests": 0.1491152305302548
+    },
+    {
+      "condition": "H",
+      "contrast": "real_minus_GM",
+      "values_pp": [
+        2.9054616834629843,
+        2.5401479764056045,
+        2.3521331885067442,
+        1.7588637282455744,
+        1.9556460451138125
+      ],
+      "mean_pp": 2.302450524346944,
+      "sd_pp": 0.4578075074645404,
+      "ci95_pp": [
+        1.734007424220822,
+        2.870893624473066
+      ],
+      "p_two_sided": 0.0003561461898482495,
+      "q_bh_6_tests": 0.0010684385695447485
+    },
+    {
+      "condition": "H",
+      "contrast": "real_minus_shuffle",
+      "values_pp": [
+        2.9927960136968412,
+        2.9683930580653994,
+        3.1117665109618664,
+        2.8395103822155376,
+        2.6548808346687602
+      ],
+      "mean_pp": 2.913469359921681,
+      "sd_pp": 0.17390302362482,
+      "ci95_pp": [
+        2.697540236307963,
+        3.129398483535399
+      ],
+      "p_two_sided": 3.032059255221491e-06,
+      "q_bh_6_tests": 1.8192355531328944e-05
+    },
+    {
+      "condition": "Z",
+      "contrast": "real_minus_GM",
+      "values_pp": [
+        -0.7350111785994429,
+        0.1641476257044472,
+        -0.7223469700881169,
+        -0.026302586908133474,
+        -1.032132993672763
+      ],
+      "mean_pp": -0.4703292207128018,
+      "sd_pp": 0.512082387001944,
+      "ci95_pp": [
+        -1.106163484767364,
+        0.1655050433417603
+      ],
+      "p_two_sided": 0.10922459095099737,
+      "q_bh_6_tests": 0.16383688642649608
+    },
+    {
+      "condition": "Z",
+      "contrast": "real_minus_shuffle",
+      "values_pp": [
+        -0.09059779935023382,
+        -0.008767528969366722,
+        0.04020886202343865,
+        0.21641184006078173,
+        0.16429375118727219
+      ],
+      "mean_pp": 0.0643098249903784,
+      "sd_pp": 0.12554813483557514,
+      "ci95_pp": [
+        -0.0915787740765874,
+        0.22019842405734422
+      ],
+      "p_two_sided": 0.31592011082987653,
+      "q_bh_6_tests": 0.37910413299585183
+    }
+  ],
+  "per_seed": [
+    {
+      "condition": "N",
+      "seed": 0,
+      "PUM_real": 0.6168102755439521,
+      "GM": 0.6117689463865603,
+      "shuffle_mean": 0.6164559212481066,
+      "real_minus_GM_pp": 0.504132915739175,
+      "real_minus_shuffle_pp": 0.03543542958455159,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "N",
+      "seed": 1,
+      "PUM_real": 0.6091873961900216,
+      "GM": 0.6105025255354282,
+      "shuffle_mean": 0.6077195657150651,
+      "real_minus_GM_pp": -0.13151293454065627,
+      "real_minus_shuffle_pp": 0.14678304749564663,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "N",
+      "seed": 2,
+      "PUM_real": 0.6131961052687979,
+      "GM": 0.610940901983897,
+      "shuffle_mean": 0.6096026361037101,
+      "real_minus_GM_pp": 0.22552032849009196,
+      "real_minus_shuffle_pp": 0.3593469165087737,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "N",
+      "seed": 3,
+      "PUM_real": 0.611900459321101,
+      "GM": 0.6136101274701296,
+      "shuffle_mean": 0.6073705693535895,
+      "real_minus_GM_pp": -0.17096681490285093,
+      "real_minus_shuffle_pp": 0.452988996751158,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "N",
+      "seed": 4,
+      "PUM_real": 0.6071854770753472,
+      "GM": 0.6086662153012864,
+      "shuffle_mean": 0.6068540157718105,
+      "real_minus_GM_pp": -0.14807382259391932,
+      "real_minus_shuffle_pp": 0.033146130353667314,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "H",
+      "seed": 0,
+      "PUM_real": 0.7410559027388787,
+      "GM": 0.7120012859042488,
+      "shuffle_mean": 0.7111279426019103,
+      "real_minus_GM_pp": 2.9054616834629843,
+      "real_minus_shuffle_pp": 2.9927960136968412,
+      "capture_auroc": 0.8853125311586559,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "H",
+      "seed": 1,
+      "PUM_real": 0.7365065293736575,
+      "GM": 0.7111050496096014,
+      "shuffle_mean": 0.7068225987930035,
+      "real_minus_GM_pp": 2.5401479764056045,
+      "real_minus_shuffle_pp": 2.9683930580653994,
+      "capture_auroc": 0.8904379362510001,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "H",
+      "seed": 2,
+      "PUM_real": 0.7409877108468946,
+      "GM": 0.7174663789618272,
+      "shuffle_mean": 0.709870045737276,
+      "real_minus_GM_pp": 2.3521331885067442,
+      "real_minus_shuffle_pp": 3.1117665109618664,
+      "capture_auroc": 0.892658698638012,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "H",
+      "seed": 3,
+      "PUM_real": 0.7357028392181313,
+      "GM": 0.7181142019356755,
+      "shuffle_mean": 0.7073077353959759,
+      "real_minus_GM_pp": 1.7588637282455744,
+      "real_minus_shuffle_pp": 2.8395103822155376,
+      "capture_auroc": 0.88960043928636,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "H",
+      "seed": 4,
+      "PUM_real": 0.7389322123885185,
+      "GM": 0.7193757519373803,
+      "shuffle_mean": 0.7123834040418309,
+      "real_minus_GM_pp": 1.9556460451138125,
+      "real_minus_shuffle_pp": 2.6548808346687602,
+      "capture_auroc": 0.8907174994644885,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "Z",
+      "seed": 0,
+      "PUM_real": 0.7805390081976395,
+      "GM": 0.787889119983634,
+      "shuffle_mean": 0.7814449861911419,
+      "real_minus_GM_pp": -0.7350111785994429,
+      "real_minus_shuffle_pp": -0.09059779935023382,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "Z",
+      "seed": 1,
+      "PUM_real": 0.7806169417884785,
+      "GM": 0.778975465531434,
+      "shuffle_mean": 0.7807046170781722,
+      "real_minus_GM_pp": 0.1641476257044472,
+      "real_minus_shuffle_pp": -0.008767528969366722,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "Z",
+      "seed": 2,
+      "PUM_real": 0.7794333253776126,
+      "GM": 0.7866567950784937,
+      "shuffle_mean": 0.7790312367573782,
+      "real_minus_GM_pp": -0.7223469700881169,
+      "real_minus_shuffle_pp": 0.04020886202343865,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "Z",
+      "seed": 3,
+      "PUM_real": 0.7849763520260298,
+      "GM": 0.7852393778951111,
+      "shuffle_mean": 0.782812233625422,
+      "real_minus_GM_pp": -0.026302586908133474,
+      "real_minus_shuffle_pp": 0.21641184006078173,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    },
+    {
+      "condition": "Z",
+      "seed": 4,
+      "PUM_real": 0.7764085278831776,
+      "GM": 0.7867298578199052,
+      "shuffle_mean": 0.7747655903713049,
+      "real_minus_GM_pp": -1.032132993672763,
+      "real_minus_shuffle_pp": 0.16429375118727219,
+      "capture_auroc": null,
+      "n_pairs": 205303
+    }
+  ],
+  "interpretation": "Conditional on one frozen generating instance. Non-significance is not equivalence; Z has shared generating weights, not absence of all user structure."
+}

@@ -1,0 +1,20 @@
+--- recorded/schedule.py
++++ portable/schedule.py
+@@ -47,13 +47,15 @@
+         writer=csv.DictWriter(f,fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)
+ 
+ def main():
++    gpus=[int(x) for x in os.environ['CRC_GPUS'].split(',')]
++    assert len(gpus)==2 and gpus[0]!=gpus[1], 'Set CRC_GPUS to two distinct GPU IDs'
+     lock=(ROOT/'queue.lock').open('w'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+     assert json.loads((ROOT/'preflight'/'report.json').read_text())['status']=='passed'
+     started=time.time(); results=[]
+     for seed in range(5):
+-        write(ROOT/'queue_status.json',{'state':'running','pid':os.getpid(),'started':started,'seed_in_progress':seed,'completed_fits':len(results),'planned_fits':30,'gpus':[2,3]})
++        write(ROOT/'queue_status.json',{'state':'running','pid':os.getpid(),'started':started,'seed_in_progress':seed,'completed_fits':len(results),'planned_fits':30,'gpus':gpus})
+         with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+-            futures=[pool.submit(arm_seed,'GM',seed,2),pool.submit(arm_seed,'PUM',seed,3)]
++            futures=[pool.submit(arm_seed,'GM',seed,gpus[0]),pool.submit(arm_seed,'PUM',seed,gpus[1])]
+             for future in futures:results.extend(future.result())
+     summarize(results)
+     write(ROOT/'queue_status.json',{'state':'completed','pid':os.getpid(),'started':started,'finished':time.time(),'completed_fits':30,'shuffle_evaluations':300})

@@ -1,0 +1,20 @@
+--- recorded/experiment.py
++++ portable/experiment.py
+@@ -1,7 +1,7 @@
+ from pathlib import Path
+ import os,sys,argparse,json,hashlib,time,traceback,random,importlib.util,gc
+ ROOT=Path(__file__).resolve().parent
+-parser=argparse.ArgumentParser(add_help=False); parser.add_argument('--gpu',type=int,default=2)
++parser=argparse.ArgumentParser(add_help=False); parser.add_argument('--gpu',type=int,default=0)
+ known,_=parser.parse_known_args(); os.environ['CUDA_VISIBLE_DEVICES']=str(known.gpu)
+ os.environ.setdefault('OMP_NUM_THREADS','2'); os.environ.setdefault('MKL_NUM_THREADS','2')
+ sys.path.insert(0,str(ROOT/'code'))
+@@ -175,7 +175,7 @@
+     write(out/'report.json',report); write(ROOT/'code_manifest.json',code_hashes()); print(json.dumps(report,indent=2),flush=True)
+ 
+ def main():
+-    p=argparse.ArgumentParser(); p.add_argument('action',choices=['run','preflight']); p.add_argument('--gpu',type=int,default=2)
++    p=argparse.ArgumentParser(); p.add_argument('action',choices=['run','preflight']); p.add_argument('--gpu',type=int,default=0)
+     p.add_argument('--arm',choices=['BPR','GM','ATT','MWN'],default='BPR'); p.add_argument('--seed',type=int,default=0); p.add_argument('--resume',action='store_true')
+     args=p.parse_args()
+     try:preflight(args) if args.action=='preflight' else run(args)

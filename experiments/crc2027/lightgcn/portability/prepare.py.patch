@@ -1,0 +1,57 @@
+--- recorded/prepare.py
++++ portable/prepare.py
+@@ -1,47 +1,23 @@
+ from pathlib import Path
+-import json, hashlib, shutil, subprocess, tarfile, struct, sys, difflib, platform
++import json, hashlib, shutil, subprocess, tarfile, struct, sys, difflib, platform, os
+ ROOT=Path(__file__).resolve().parent
+-PROJECT=Path('<recorded-project-directory>')
++SOURCE=Path(os.environ['CRC_DATA_DIR']).resolve()
+ def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+ def hbytes(b):return hashlib.sha256(b).hexdigest()
+ def write(p,o):p.write_text(json.dumps(o,indent=2,allow_nan=False))
+ 
+ def main():
+     assert not (ROOT/'input_manifest.json').exists(),'Inputs already frozen'
+-    code=ROOT/'code'; data=ROOT/'data'; hist=ROOT/'history'
+-    for d in [code,data,hist]:d.mkdir(exist_ok=True)
+-    original=(PROJECT/'stage5_lgcn.py').read_bytes()
+-    git=subprocess.check_output(['git','show','7c35ae2:stage5_lgcn.py'],cwd=PROJECT)
+-    with tarfile.open(PROJECT/'migration_5090'/'before_path_adaptation.tar.gz') as t:
+-        archived=t.extractfile('stage5_lgcn.py').read()
+-    assert original==git==archived,'Historical source differs; inspect before fixing'
+-    (hist/'stage5_lgcn_original.py').write_bytes(original)
+-    head=(PROJECT/'__pycache__'/'stage5_lgcn.cpython-311.pyc').read_bytes()[:16]
+-    flags,stamp,size=struct.unpack('<III',head[4:16])
+-    provenance={'git_commit':'7c35ae22cccf18ebe2abe88f155c3b47b15e2b3b',
+-        'current_sha256':hbytes(original),'git_sha256':hbytes(git),'pre_migration_sha256':hbytes(archived),
+-        'pyc_header':{'flags':flags,'source_mtime':stamp,'source_size':size,
+-            'matches_current_source_metadata':flags==0 and stamp==int((PROJECT/'stage5_lgcn.py').stat().st_mtime) and size==len(original)},
+-        'scope':'Three source snapshots agree; old result JSON did not save a runtime code hash.'}
+-    for p in (PROJECT/'phase3_lgcn_tsv_backup').glob('*.json'):
+-        shutil.copy2(p,hist/p.name)
+-    write(hist/'provenance.json',provenance)
+-    text=original.decode()
+-    before='    deg.scatter_add_(0, u, torch.ones(len(u)))\n    deg.scatter_add_(0, v, torch.ones(len(v)))\n    deg.scatter_add_(0, v, torch.ones(len(v)))\n    deg.scatter_add_(0, u, torch.ones(len(u)))\n'
+-    after='    deg.scatter_add_(0, u, torch.ones(len(u)))\n    deg.scatter_add_(0, v, torch.ones(len(v)))\n'
+-    assert text.count(before)==1
+-    fixed=text.replace(before,after)
+-    (code/'stage5_lgcn.py').write_text(fixed)
+-    (ROOT/'normalization.patch').write_text(''.join(difflib.unified_diff(text.splitlines(True),fixed.splitlines(True),fromfile='historical/stage5_lgcn.py',tofile='corrected/stage5_lgcn.py')))
+-    for n in ['stage1.py','stage5.py']:shutil.copy2(PROJECT/n,code/n)
++    code=ROOT/'code'; data=ROOT/'data'
++    data.mkdir(exist_ok=True)
++    provenance=json.loads((ROOT/'normalization_provenance.json').read_text())
+     sys.path.insert(0,str(code))
+     import numpy as np
+     import pandas as pd
+     import stage1 as S1
+-    source=PROJECT/'work_tsv'; meta=json.loads((source/'meta.json').read_text()); U=meta['n_users']
++    source=SOURCE; meta=json.loads((source/'meta.json').read_text()); U=meta['n_users']
+     pairs=S1.build_pairs(pd.read_parquet(source/'log.parquet'))
+-    for e,P in pairs.items():
+-        np.testing.assert_array_equal(P,np.load(ROOT.parent/'e4_implant'/'data'/f'original_env{e}.npy'))
++    assert len(pairs[0])+len(pairs[1])==421633 and len(pairs[2])==206168
+     train=np.concatenate([pairs[0],pairs[1]]); test=pairs[2]
+     items=np.unique(np.concatenate([train[:,1:3].ravel(),test[:,1:3].ravel()]))
+     for name,P in [('train',train),('test',test)]:

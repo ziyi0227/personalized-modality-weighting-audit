@@ -1,0 +1,4 @@
+# CPU-only result checking and figure rendering; tested with Python 3.10.
+numpy==1.26.4
+scipy==1.15.3
+matplotlib==3.10.9

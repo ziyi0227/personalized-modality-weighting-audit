@@ -1,44 +1,22 @@
 #!/usr/bin/env python3
-"""CrossFit-Disagree Stage-5: AUDIT of the "user-level modality weighting" claim.
+"""Audit per-user modality weights on a shared collaborative MF backbone.
 
-This is NOT our certificate method. It faithfully reduces onto ONE shared
-collaborative MF backbone (p_u . q_i + b_i) the family of per-user modality-
-weighting mechanisms that M3CSR (RecSys'24, Kuaishou), attention gates, Meta-
-weight nets, GUIDER, etc. claim as their contribution -- and subjects EACH of
-them to the decisive control those papers never ran: a within-activity-decile
-shuffle of the user<->weight binding, applied at EVAL time only.
+GM preserves collaborative personalization and user-conditioned modality scores;
+only its modality mixture is shared. real-GM measures incremental utility;
+real-shuf measures dependence on the frozen user-weight binding. Both contrasts
+are needed to assess the contribution of per-user weighting.
 
-Arms share the same backbone; they differ ONLY in the modality-weighting head:
+PUM is a per-user table; ATT a bilinear gate; MWN a user-embedding MLP;
+GUIDER is the factorized table called LRG in the paper. ATTd/MWNd use separate
+gate embeddings. These are controlled parameterizations, not six original
+published systems. Uniform initial mixtures do not imply identical full scores.
 
-  BPR      s = p_u.q_i + b_i                                  (no-modality floor)
-  GM       s += scale * sum_m  alpha_m       * cos(g_m(p_u), e_m(i))   (GLOBAL weight)
-  <H>-real s += scale * sum_m  alpha^H_{u,m} * cos(g_m(p_u), e_m(i))   (per-user weight)
-  <H>-shuf same as <H>-real but the weight head is queried with a within-decile
-           PERMUTED user identity pi(u); the base score, q_i, and both modality
-           projections stay indexed by the TRUE u, so ONLY the weight<->user
-           binding is scrambled.
+Shuffle is applied only after training, within activity groups. Scoring retains
+the recipient user; only the weight head receives the permuted identity.
+The historical sampled-ranking protocol is retained (see docs/PROTOCOL.md).
 
-Per-user heads H audited (all start at a uniform softmax == GM, so <H>-real - GM
-is the pure value of making the weight per-user):
-  PUM     free per-user weight table         (M3CSR user-modality-strength; max capacity)
-  ATT     per-user attention over modalities (bilinear gate, query = f(p_u))
-  MWN     hypernetwork MLP(p_u) -> weights   (Meta-weight-net family)
-  GUIDER  low-rank per-user weight table     (regularized/guided capacity)
-
-Decisive per head (paired t across seeds in stage5_agg):
-  <H>-real - GM        = value of making the weight per-user (raw capacity incl. overfit)
-  <H>real - <H>shuf    = value of the CORRECT per-user binding = TRUE personalization,
-                         capacity held fixed. ~0 => the "personalization" is fake.
-
-CRITICAL: the shuffle is NEVER applied at train time. A permutation is a bijection;
-training a per-user head with a permuted index just relabels which slot learns which
-user's optimum -- the scramble is fully absorbed and -shuf converges bit-identical to
--real. We FREEZE -real and permute the weight<->user binding only at eval (mirrors
-stage2's post-hoc certificate shuffle), averaging N_PERM draws for variance reduction.
-
-Usage:
-  CF_WORK=./work_tsv python stage5.py --seed 0 [--epochs 15] [--implant 0.5]
-Requires stage1 prep outputs in $CF_WORK (features.npz, log.parquet, meta.json).
+Usage: CF_WORK=./work_tsv python stage5.py --seed 0 --epochs 15
+Inputs: features.npz, log.parquet, meta.json from the data preparation pipeline.
 """
 import argparse, json, os, time
 import numpy as np
@@ -363,7 +341,9 @@ def main():
         channels = {"tag": fz["F_tag"], "music": fz["F_music"], "meta": fz["F_meta"]}
     mod_list = list(channels)
     n_users = meta["n_users"]
-    n_videos = meta.get("n_videos", meta.get("n_items", max(fz[k].shape[0] for k in channels)))
+    n_videos = meta.get("n_videos", meta.get("n_items"))
+    if n_videos is None:
+        n_videos = max(values.shape[0] for values in channels.values())
 
     log("building session pairs...")
     if "urow" in df.columns:

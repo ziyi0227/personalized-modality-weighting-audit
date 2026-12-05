@@ -1,0 +1,698 @@
+{
+  "source": "AAAI-27 CRC, manuscript commit edcacd1abd28222f037d23ab21bcaba4dd6610fb",
+  "cells": [
+    {
+      "table": 2,
+      "row": "TSV",
+      "column": "pair_acc",
+      "expected": 1.89,
+      "expected_stars": 3
+    },
+    {
+      "table": 2,
+      "row": "TSV",
+      "column": "ndcg",
+      "expected": -0.4,
+      "expected_stars": 0
+    },
+    {
+      "table": 2,
+      "row": "TSV",
+      "column": "recall",
+      "expected": 1.21,
+      "expected_stars": 1
+    },
+    {
+      "table": 2,
+      "row": "27K",
+      "column": "pair_acc",
+      "expected": 3.61,
+      "expected_stars": 3
+    },
+    {
+      "table": 2,
+      "row": "27K",
+      "column": "ndcg",
+      "expected": -2.46,
+      "expected_stars": 3
+    },
+    {
+      "table": 2,
+      "row": "27K",
+      "column": "recall",
+      "expected": 2.64,
+      "expected_stars": 3
+    },
+    {
+      "table": 2,
+      "row": "ML",
+      "column": "pair_acc",
+      "expected": 3.5,
+      "expected_stars": 3
+    },
+    {
+      "table": 2,
+      "row": "ML",
+      "column": "ndcg",
+      "expected": 1.83,
+      "expected_stars": 3
+    },
+    {
+      "table": 2,
+      "row": "ML",
+      "column": "recall",
+      "expected": 5.86,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "TSV/pair_acc",
+      "expected": -0.21,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "TSV/ndcg",
+      "expected": -0.12,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "TSV/recall",
+      "expected": -0.2,
+      "expected_stars": 0
+    },
+    {
+      "table": 4,
+      "row": "PUM",
+      "column": "TSV/pp",
+      "expected": 0.12,
+      "expected_stars": 0
+    },
+    {
+      "table": 4,
+      "row": "PUM",
+      "column": "TSV/%gain",
+      "expected": 6.1,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "27K/pair_acc",
+      "expected": -0.44,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "27K/ndcg",
+      "expected": -0.32,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "27K/recall",
+      "expected": -0.6,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "PUM",
+      "column": "27K/pp",
+      "expected": 0.13,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "PUM",
+      "column": "27K/%gain",
+      "expected": 3.5,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "ML/pair_acc",
+      "expected": -0.13,
+      "expected_stars": 1
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "ML/ndcg",
+      "expected": -0.24,
+      "expected_stars": 1
+    },
+    {
+      "table": 3,
+      "row": "PUM",
+      "column": "ML/recall",
+      "expected": -0.31,
+      "expected_stars": 1
+    },
+    {
+      "table": 4,
+      "row": "PUM",
+      "column": "ML/pp",
+      "expected": 0.11,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "PUM",
+      "column": "ML/%gain",
+      "expected": 3.2,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "TSV/pair_acc",
+      "expected": 0.44,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "TSV/ndcg",
+      "expected": -0.46,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "TSV/recall",
+      "expected": -0.53,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "ATT",
+      "column": "TSV/pp",
+      "expected": 1.2,
+      "expected_stars": 1
+    },
+    {
+      "table": 4,
+      "row": "ATT",
+      "column": "TSV/%gain",
+      "expected": 63.4,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "27K/pair_acc",
+      "expected": -0.69,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "27K/ndcg",
+      "expected": 0.54,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "27K/recall",
+      "expected": -0.17,
+      "expected_stars": 0
+    },
+    {
+      "table": 4,
+      "row": "ATT",
+      "column": "27K/pp",
+      "expected": 4.64,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "ATT",
+      "column": "27K/%gain",
+      "expected": 128.5,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "ML/pair_acc",
+      "expected": -1.25,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "ML/ndcg",
+      "expected": -0.97,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "ATT",
+      "column": "ML/recall",
+      "expected": -1.83,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "ATT",
+      "column": "ML/pp",
+      "expected": 1.29,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "ATT",
+      "column": "ML/%gain",
+      "expected": 36.7,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "TSV/pair_acc",
+      "expected": -0.17,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "TSV/ndcg",
+      "expected": -0.63,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "TSV/recall",
+      "expected": -1.08,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "MWN",
+      "column": "TSV/pp",
+      "expected": 1.06,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "MWN",
+      "column": "TSV/%gain",
+      "expected": 56.2,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "27K/pair_acc",
+      "expected": 0.29,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "27K/ndcg",
+      "expected": 0.88,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "27K/recall",
+      "expected": 0.57,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "MWN",
+      "column": "27K/pp",
+      "expected": 3.15,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "MWN",
+      "column": "27K/%gain",
+      "expected": 87.5,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "ML/pair_acc",
+      "expected": -0.91,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "ML/ndcg",
+      "expected": -1.0,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "MWN",
+      "column": "ML/recall",
+      "expected": -1.39,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "MWN",
+      "column": "ML/pp",
+      "expected": 0.92,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "MWN",
+      "column": "ML/%gain",
+      "expected": 26.4,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "TSV/pair_acc",
+      "expected": -0.42,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "TSV/ndcg",
+      "expected": -0.56,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "TSV/recall",
+      "expected": -0.85,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "GUIDER",
+      "column": "TSV/pp",
+      "expected": 0.65,
+      "expected_stars": 1
+    },
+    {
+      "table": 4,
+      "row": "GUIDER",
+      "column": "TSV/%gain",
+      "expected": 34.5,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "27K/pair_acc",
+      "expected": -0.48,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "27K/ndcg",
+      "expected": -0.35,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "27K/recall",
+      "expected": -0.6,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "GUIDER",
+      "column": "27K/pp",
+      "expected": 0.03,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "GUIDER",
+      "column": "27K/%gain",
+      "expected": 0.9,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "ML/pair_acc",
+      "expected": -1.12,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "ML/ndcg",
+      "expected": -0.88,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "GUIDER",
+      "column": "ML/recall",
+      "expected": -1.74,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "GUIDER",
+      "column": "ML/pp",
+      "expected": 0.78,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "GUIDER",
+      "column": "ML/%gain",
+      "expected": 22.1,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "TSV/pair_acc",
+      "expected": -0.7,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "TSV/ndcg",
+      "expected": -0.65,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "TSV/recall",
+      "expected": -1.14,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "ATTd",
+      "column": "TSV/pp",
+      "expected": 0.43,
+      "expected_stars": 0
+    },
+    {
+      "table": 4,
+      "row": "ATTd",
+      "column": "TSV/%gain",
+      "expected": 22.9,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "27K/pair_acc",
+      "expected": -0.5,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "27K/ndcg",
+      "expected": -0.36,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "27K/recall",
+      "expected": -0.62,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "ATTd",
+      "column": "27K/pp",
+      "expected": 0.02,
+      "expected_stars": 1
+    },
+    {
+      "table": 4,
+      "row": "ATTd",
+      "column": "27K/%gain",
+      "expected": 0.6,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "ML/pair_acc",
+      "expected": -1.55,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "ML/ndcg",
+      "expected": -1.17,
+      "expected_stars": 3
+    },
+    {
+      "table": 3,
+      "row": "ATTd",
+      "column": "ML/recall",
+      "expected": -2.4,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "ATTd",
+      "column": "ML/pp",
+      "expected": 0.88,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "ATTd",
+      "column": "ML/%gain",
+      "expected": 25.0,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "TSV/pair_acc",
+      "expected": -0.69,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "TSV/ndcg",
+      "expected": -0.68,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "TSV/recall",
+      "expected": -1.31,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "MWNd",
+      "column": "TSV/pp",
+      "expected": 0.68,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "MWNd",
+      "column": "TSV/%gain",
+      "expected": 35.8,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "27K/pair_acc",
+      "expected": 0.26,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "27K/ndcg",
+      "expected": 0.16,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "27K/recall",
+      "expected": 0.32,
+      "expected_stars": 3
+    },
+    {
+      "table": 4,
+      "row": "MWNd",
+      "column": "27K/pp",
+      "expected": 0.01,
+      "expected_stars": 1
+    },
+    {
+      "table": 4,
+      "row": "MWNd",
+      "column": "27K/%gain",
+      "expected": 0.2,
+      "expected_stars": 0
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "ML/pair_acc",
+      "expected": -0.89,
+      "expected_stars": 2
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "ML/ndcg",
+      "expected": -0.8,
+      "expected_stars": 1
+    },
+    {
+      "table": 3,
+      "row": "MWNd",
+      "column": "ML/recall",
+      "expected": -1.26,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "MWNd",
+      "column": "ML/pp",
+      "expected": 0.34,
+      "expected_stars": 2
+    },
+    {
+      "table": 4,
+      "row": "MWNd",
+      "column": "ML/%gain",
+      "expected": 9.6,
+      "expected_stars": 0
+    }
+  ]
+}

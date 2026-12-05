@@ -1,0 +1,434 @@
+{
+  "verification_status": "ANALYZED",
+  "checked_at": 1792938415.277498,
+  "passed": true,
+  "method": "Read-only reaggregation of all saved predictions, logs and statistics; no retraining or new inference.",
+  "completed_fits": 30,
+  "completed_epochs": 450,
+  "checked_prediction_files": 330,
+  "shuffle_evaluations": 300,
+  "wall_seconds": 327.2111165523529,
+  "job_seconds_range": [
+    15.313730716705322,
+    21.24256682395935
+  ],
+  "epoch_seconds_median": 1.0540525913238525,
+  "batch_count_per_epoch": 52,
+  "code_data_source_hashes_unchanged": true,
+  "same_pairs_and_training_orders": true,
+  "group_counts": {
+    "seen_pairs": 194061,
+    "unseen_pairs": 11242
+  },
+  "capture_auroc_mean": 0.8897454209597033,
+  "capture_auroc_sd": 0.002719523513086068,
+  "capture_auroc_range": [
+    0.8853125311586559,
+    0.892658698638012
+  ],
+  "mean_accuracies": {
+    "N": {
+      "PUM_percent": 61.1655942679844,
+      "GM_percent": 61.10977433354603,
+      "shuffle_percent": 60.96005416384565
+    },
+    "H": {
+      "PUM_percent": 73.86370389132162,
+      "GM_percent": 71.56125336697467,
+      "shuffle_percent": 70.95023453139993
+    },
+    "Z": {
+      "PUM_percent": 78.03948310545876,
+      "GM_percent": 78.50981232617156,
+      "shuffle_percent": 77.9751732804684
+    }
+  },
+  "tests": [
+    {
+      "condition": "N",
+      "contrast": "real_minus_GM",
+      "values_pp": [
+        0.504132915739175,
+        -0.13151293454065627,
+        0.22552032849009196,
+        -0.17096681490285093,
+        -0.14807382259391932
+      ],
+      "mean_pp": 0.05581993443836808,
+      "sd_pp": 0.29911588497501207,
+      "ci95_pp": [
+        -0.31558149122596335,
+        0.4272213601026995
+      ],
+      "p_two_sided": 0.6978922999875227,
+      "q_bh_6_tests": 0.6978922999875227
+    },
+    {
+      "condition": "N",
+      "contrast": "real_minus_shuffle",
+      "values_pp": [
+        0.03543542958455159,
+        0.14678304749564663,
+        0.3593469165087737,
+        0.452988996751158,
+        0.033146130353667314
+      ],
+      "mean_pp": 0.20554010413875945,
+      "sd_pp": 0.1916997419106877,
+      "ci95_pp": [
+        -0.03248656385669518,
+        0.4435667721342141
+      ],
+      "p_two_sided": 0.0745576152651274,
+      "q_bh_6_tests": 0.1491152305302548
+    },
+    {
+      "condition": "H",
+      "contrast": "real_minus_GM",
+      "values_pp": [
+        2.9054616834629843,
+        2.5401479764056045,
+        2.3521331885067442,
+        1.7588637282455744,
+        1.9556460451138125
+      ],
+      "mean_pp": 2.302450524346944,
+      "sd_pp": 0.4578075074645404,
+      "ci95_pp": [
+        1.734007424220822,
+        2.870893624473066
+      ],
+      "p_two_sided": 0.0003561461898482495,
+      "q_bh_6_tests": 0.0010684385695447485
+    },
+    {
+      "condition": "H",
+      "contrast": "real_minus_shuffle",
+      "values_pp": [
+        2.9927960136968412,
+        2.9683930580653994,
+        3.1117665109618664,
+        2.8395103822155376,
+        2.6548808346687602
+      ],
+      "mean_pp": 2.913469359921681,
+      "sd_pp": 0.17390302362482,
+      "ci95_pp": [
+        2.697540236307963,
+        3.129398483535399
+      ],
+      "p_two_sided": 3.032059255221491e-06,
+      "q_bh_6_tests": 1.8192355531328944e-05
+    },
+    {
+      "condition": "Z",
+      "contrast": "real_minus_GM",
+      "values_pp": [
+        -0.7350111785994429,
+        0.1641476257044472,
+        -0.7223469700881169,
+        -0.026302586908133474,
+        -1.032132993672763
+      ],
+      "mean_pp": -0.4703292207128018,
+      "sd_pp": 0.512082387001944,
+      "ci95_pp": [
+        -1.106163484767364,
+        0.1655050433417603
+      ],
+      "p_two_sided": 0.10922459095099737,
+      "q_bh_6_tests": 0.16383688642649608
+    },
+    {
+      "condition": "Z",
+      "contrast": "real_minus_shuffle",
+      "values_pp": [
+        -0.09059779935023382,
+        -0.008767528969366722,
+        0.04020886202343865,
+        0.21641184006078173,
+        0.16429375118727219
+      ],
+      "mean_pp": 0.0643098249903784,
+      "sd_pp": 0.12554813483557514,
+      "ci95_pp": [
+        -0.0915787740765874,
+        0.22019842405734422
+      ],
+      "p_two_sided": 0.31592011082987653,
+      "q_bh_6_tests": 0.37910413299585183
+    }
+  ],
+  "subgroup_real_accuracies": [
+    {
+      "condition": "N",
+      "seed": 0,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6108955431539568,
+      "unseen_acc": 0.6268457569827433
+    },
+    {
+      "condition": "N",
+      "seed": 0,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6151261716676715,
+      "unseen_acc": 0.6458815157445295
+    },
+    {
+      "condition": "N",
+      "seed": 1,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6097206548456413,
+      "unseen_acc": 0.62399928838285
+    },
+    {
+      "condition": "N",
+      "seed": 1,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6074327144557639,
+      "unseen_acc": 0.6394769613947696
+    },
+    {
+      "condition": "N",
+      "seed": 2,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6098082561668754,
+      "unseen_acc": 0.6304927948763566
+    },
+    {
+      "condition": "N",
+      "seed": 2,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6117303322151282,
+      "unseen_acc": 0.6384984878135563
+    },
+    {
+      "condition": "N",
+      "seed": 3,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6114108450435688,
+      "unseen_acc": 0.6515744529443159
+    },
+    {
+      "condition": "N",
+      "seed": 3,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6100865191872659,
+      "unseen_acc": 0.6432129514321295
+    },
+    {
+      "condition": "N",
+      "seed": 4,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6080201586099216,
+      "unseen_acc": 0.6198185376267568
+    },
+    {
+      "condition": "N",
+      "seed": 4,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.6057631363334209,
+      "unseen_acc": 0.6317381248888099
+    },
+    {
+      "condition": "H",
+      "seed": 0,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7181453254389084,
+      "unseen_acc": 0.6059420032022772
+    },
+    {
+      "condition": "H",
+      "seed": 0,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7486202791905638,
+      "unseen_acc": 0.6104785625333571
+    },
+    {
+      "condition": "H",
+      "seed": 1,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7175887993981274,
+      "unseen_acc": 0.5991816402775307
+    },
+    {
+      "condition": "H",
+      "seed": 1,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7453532652104236,
+      "unseen_acc": 0.5837929194093577
+    },
+    {
+      "condition": "H",
+      "seed": 2,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7238239522624329,
+      "unseen_acc": 0.6077210460772104
+    },
+    {
+      "condition": "H",
+      "seed": 2,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7492386414580983,
+      "unseen_acc": 0.5985589752713041
+    },
+    {
+      "condition": "H",
+      "seed": 3,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7246072111346432,
+      "unseen_acc": 0.6060309553460238
+    },
+    {
+      "condition": "H",
+      "seed": 3,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7441423057698353,
+      "unseen_acc": 0.5900195694716243
+    },
+    {
+      "condition": "H",
+      "seed": 4,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7263077073703629,
+      "unseen_acc": 0.5997153531400107
+    },
+    {
+      "condition": "H",
+      "seed": 4,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7474350848444561,
+      "unseen_acc": 0.5921544209215442
+    },
+    {
+      "condition": "Z",
+      "seed": 0,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7881387811049103,
+      "unseen_acc": 0.7835794342643658
+    },
+    {
+      "condition": "Z",
+      "seed": 0,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7799094099278062,
+      "unseen_acc": 0.7914072229140723
+    },
+    {
+      "condition": "Z",
+      "seed": 1,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7800227763435209,
+      "unseen_acc": 0.7608966376089664
+    },
+    {
+      "condition": "Z",
+      "seed": 1,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7817129665414483,
+      "unseen_acc": 0.7616972069026864
+    },
+    {
+      "condition": "Z",
+      "seed": 2,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7870308820422445,
+      "unseen_acc": 0.7801992528019925
+    },
+    {
+      "condition": "Z",
+      "seed": 2,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7799557870978713,
+      "unseen_acc": 0.7704145169898594
+    },
+    {
+      "condition": "Z",
+      "seed": 3,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7851603361829528,
+      "unseen_acc": 0.7866038071517524
+    },
+    {
+      "condition": "Z",
+      "seed": 3,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7849026852381468,
+      "unseen_acc": 0.7862479985767657
+    },
+    {
+      "condition": "Z",
+      "seed": 4,
+      "arm": "GM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7877162335554284,
+      "unseen_acc": 0.7697028998398862
+    },
+    {
+      "condition": "Z",
+      "seed": 4,
+      "arm": "PUM",
+      "seen_pairs": 194061,
+      "unseen_pairs": 11242,
+      "seen_acc": 0.7767093851933154,
+      "unseen_acc": 0.7712150862835795
+    }
+  ]
+}

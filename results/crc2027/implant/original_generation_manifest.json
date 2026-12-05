@@ -1,0 +1,143 @@
+{
+  "status": "frozen",
+  "generation_seed": 0,
+  "driver_rng_seed": 7000,
+  "oracle_rng_seed": 8000,
+  "train_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "source": {
+    "features.npz": {
+      "path": "<local-path>",
+      "sha256": "aaeb384818b03f86e4a18d487c6fb362a27d6f90c1572c6b4ffd1ec7b4125cd7"
+    },
+    "log.parquet": {
+      "path": "<local-path>",
+      "sha256": "77624aced0931e9a3257b983622929303e0076deb9217edd29d8d6a0a4b4fb3e"
+    },
+    "meta.json": {
+      "path": "<local-path>",
+      "sha256": "a5792e615073e9232fabf1c4db1382d9d926fb4da5584e87d157c33f42fa1ffb"
+    }
+  },
+  "source_code": {
+    "stage1.py": "f9f4868b9aa8ebbc883f753c75888b1959c32df9e772989149863e727cf09cef",
+    "stage5.py": "8e723e38907d116b580c83d2a834ef898d6cba933fd6e57e4a55c9fcf4aeb80d"
+  },
+  "n_users": 4648,
+  "n_items": 26461,
+  "modality_order": [
+    "tag",
+    "music",
+    "meta"
+  ],
+  "original_meta": {
+    "n_users": 4648,
+    "n_videos": 31177,
+    "dims": {
+      "tag": 256,
+      "music": 128,
+      "meta": 97
+    },
+    "channel_names": {
+      "tag": "visual",
+      "music": "text",
+      "meta": "meta"
+    }
+  },
+  "oracle_standardization_train_items": 21831,
+  "scales": {
+    "tag": {
+      "mean": 0.788647433378645,
+      "std_ddof0": 0.04092812375698736
+    },
+    "music": {
+      "mean": 0.08792871941417,
+      "std_ddof0": 0.9755037709632309
+    },
+    "meta": {
+      "mean": 0.12588222014961903,
+      "std_ddof0": 1.521199865673683
+    }
+  },
+  "tie_threshold": 1e-08,
+  "conditions": {
+    "N": "natural observed directions",
+    "H": "fixed user driver tag or music, alpha=1",
+    "Z": "shared 0.5 tag + 0.5 music standardized oracle, meta=0"
+  },
+  "envs": {
+    "0": {
+      "original": 212106,
+      "retained": 211340,
+      "excluded": 766,
+      "H_flip_fraction": 0.5122693290432478,
+      "Z_flip_fraction": 0.5111195230434371,
+      "modality_conflict_fraction": 0.51143181603104,
+      "H_Z_direction_agreement": 0.7469906312103719
+    },
+    "1": {
+      "original": 209527,
+      "retained": 208692,
+      "excluded": 835,
+      "H_flip_fraction": 0.5146387978456289,
+      "Z_flip_fraction": 0.5153000594177065,
+      "modality_conflict_fraction": 0.508395146915071,
+      "H_Z_direction_agreement": 0.7483468460698062
+    },
+    "2": {
+      "original": 206168,
+      "retained": 205303,
+      "excluded": 865,
+      "H_flip_fraction": 0.5181609620901789,
+      "Z_flip_fraction": 0.5139428064860231,
+      "modality_conflict_fraction": 0.5047369010681773,
+      "H_Z_direction_agreement": 0.7431211428961096
+    }
+  },
+  "n_training_users": 4095,
+  "n_no_training_users": 553,
+  "null_meaning": "Shared generating mixture, not absence of all user effects",
+  "data_files": {
+    "activity.npy": "cd0104a4e11293ff91344f09664ef2a27fadb349de15fe13e61ca500bea360a7",
+    "driver.npy": "4dd5ba1d4c51d82130807626ed0ab0fd8629f66bb0015122b0ba285f6282f4a8",
+    "excluded_pair_ids_env0.npy": "e1e7fe588ec4da09dc7e79cce7f70fd70b4671c87acdf077b04cd651e4f66870",
+    "excluded_pair_ids_env1.npy": "0963d5ca72e1a7dd755f10882de7046cf71c6353a1915fd03055cb84c6e70565",
+    "excluded_pair_ids_env2.npy": "afaea1793c45acea6748eee3aa7c512bba378513782febb74ba5c2ec1a61bbec",
+    "features.npz": "d4ad5920d289354b8a5306c3d3d62064f714fe3860cee60120f2ab78e4ab65cd",
+    "H_env0.npy": "e153c88a2c88edae2b105e3e426f9f472b93624bdb4e9ad7eac1e4a1f387ffad",
+    "H_env1.npy": "678a2aba019e7f36f309a94122fd4e43ffa25bfdc11b44efdf7b6714e0d03d64",
+    "H_env2.npy": "e8c57ce7983180d0c937728b8899c2d1de5fc899694360900289914face3785e",
+    "item_ids.npy": "415a9010b4f2e601948b373745137428735246570613a4c35934166e6c68cd28",
+    "N_env0.npy": "6f90f56ae390aecd08f1738c2fa325e537f35dc8b44f52a00e162d61d368a440",
+    "N_env1.npy": "69d443f4e9548f97bce46c67897409f9e0ec805afaf560ffd80873881cf556ed",
+    "N_env2.npy": "1b2ae28347c7b4b558815fdb21a010c658e4d99452d11929574651ed5982b46e",
+    "oracle_scores.npz": "c6ede31df4553cf0bcba07d6a71bef77009bf4e8f033b6f9ff3cd4d75e555b53",
+    "oracle_train_item_ids.npy": "9684e5e1ae81e21cc01626a7e9b31e51f672876185ae0c7c5df690aed1822c38",
+    "oracle_vectors.npz": "d4d11c16c6cd1298ea1b018ac725b4d938a70492fb203e38b53d567aae5d1461",
+    "original_env0.npy": "9aedcd7cde0f610710b3cab7dc8e798443dab293bdb80b264b6d1017105c732d",
+    "original_env1.npy": "71d10c36213386f778c0759bd7f800c2d3ce72766a6b61bcf27b56111726626b",
+    "original_env2.npy": "0059649c82b9e53c74cb52dbc4a32b7563f2048c57e1613d19fde1090ec6c6f8",
+    "pair_ids_env0.npy": "9e3818756ef398c2ac61a3c3a3cc0f5308b5609f95d72871208e7ba02a00c654",
+    "pair_ids_env1.npy": "36578f83604e2bcf8f5a5d8f90ed90a6eeed22fd94eee91fd6222086f30b09e5",
+    "pair_ids_env2.npy": "51f826219641894387a666d7ba78502e8b1bea035d33b2b3fb7bb2ee1941d776",
+    "permutations_s0.npy": "41ed062b1674794384b76a1af64290b405f7a4dc1d7b208ccca9dbd6f7511c13",
+    "permutations_s1.npy": "178c6a1cd142e78618fec0413a9c9fe171c64f9dee855e5dae7982011467b960",
+    "permutations_s2.npy": "69c11e64e1fb5c5bea68a51d565e179dc408cdcc0e7fd1529c05d9fba33fc7f2",
+    "permutations_s3.npy": "1e91f3489bd523528326609ca72be0184dced287725c81760eb8d53908471c64",
+    "permutations_s4.npy": "1cc8c11947980dabcf5b64fc537084b92d1648673dff0b2eb10bbfe8d5c73a2d",
+    "train_pair_counts.npy": "df5886ef27aa91c1eef88a3151eda29c04185e0d593d55e76917f28f89b8cce6",
+    "Z_env0.npy": "fa228be8689d9090f8d403f3f3bfa571dd3da310a65954c1584f78c5af0c4872",
+    "Z_env1.npy": "857a6496092f27f998fc2b34dcc103fb92a7e2450cc97bb64b4a9077189c538a",
+    "Z_env2.npy": "f8b1f4275224c3aaaacb7f6e7ea363873f44f5923bedf8358dcf5da901f26516"
+  },
+  "runtime": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  }
+}

@@ -1,0 +1,11 @@
+--- recorded/prepare.py
++++ portable/prepare.py
+@@ -6,7 +6,7 @@
+ import numpy as np
+ import pandas as pd
+ import stage1 as S1
+-SOURCE=Path('<recorded-tsv-directory>')
++SOURCE=Path(os.environ['CRC_DATA_DIR']).resolve()
+ 
+ def sha(p):
+     h=hashlib.sha256()

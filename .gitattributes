@@ -1,0 +1,9 @@
+# Preserve recorded source/result bytes across Windows and Linux checkouts.
+*.py text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.patch text eol=lf whitespace=-blank-at-eol
+*.sh text eol=lf
+*.pdf binary
+*.png binary

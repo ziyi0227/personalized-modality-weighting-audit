@@ -1,0 +1,272 @@
+{
+  "verification_status": "ANALYZED",
+  "checked_at": 1792939626.4351761,
+  "passed": true,
+  "method": "Read-only full prediction/log reaggregation and independent paired-statistics checks; no retraining or new inference.",
+  "completed_fits": 20,
+  "completed_epochs": 300,
+  "checked_prediction_files": 220,
+  "shuffle_evaluations": 200,
+  "wall_seconds": 261.61006355285645,
+  "job_seconds_range": [
+    13.384665250778198,
+    27.285922050476074
+  ],
+  "epoch_seconds_median": 1.2842603921890259,
+  "code_data_source_hashes_unchanged": true,
+  "matched_initialization_and_batch_traces": true,
+  "permutations_bijective_and_activity_preserving": true,
+  "maximum_checkpoint_prediction_difference": 4.76837158203125e-07,
+  "seen_test_pairs": 195006,
+  "unseen_test_pairs": 11162,
+  "mean_accuracy_percent": {
+    "BPR": 60.57079663187304,
+    "GM": 61.09299212292887,
+    "ATT": 61.352489232082576,
+    "MWN": 60.824764269915796
+  },
+  "mean_shuffle_percent": {
+    "ATT": 60.157905203523335,
+    "MWN": 59.98233479492453
+  },
+  "tests": [
+    {
+      "head": "ATT",
+      "contrast": "real_minus_GM",
+      "values_pp": [
+        0.42101587055216605,
+        0.19935198478910898,
+        0.5936905824376226,
+        -0.18674091032556683,
+        0.27016801831516446
+      ],
+      "mean_pp": 0.25949710915369906,
+      "sd_pp": 0.2918189773580573,
+      "ci95_pp": [
+        -0.10284400902444074,
+        0.6218382273318388
+      ],
+      "p_two_sided": 0.11766553683328844,
+      "q_bh_4_tests": 0.15688738244438458
+    },
+    {
+      "head": "ATT",
+      "contrast": "real_minus_shuffle",
+      "values_pp": [
+        1.0839218501416337,
+        1.6449934034379665,
+        0.9847066470063282,
+        1.2116089790850215,
+        1.0476892631252288
+      ],
+      "mean_pp": 1.1945840285592357,
+      "sd_pp": 0.26506186025652595,
+      "ci95_pp": [
+        0.8654662593817897,
+        1.5237017977366818
+      ],
+      "p_two_sided": 0.0005454423207322275,
+      "q_bh_4_tests": 0.0018117520565098606
+    },
+    {
+      "head": "MWN",
+      "contrast": "real_minus_GM",
+      "values_pp": [
+        0.44672306080477675,
+        -0.9579566179038435,
+        0.301210663148499,
+        -0.7513290132319272,
+        -0.3797873578828881
+      ],
+      "mean_pp": -0.2682278530130766,
+      "sd_pp": 0.6238936319811696,
+      "ci95_pp": [
+        -1.042894114552685,
+        0.5064384085265318
+      ],
+      "p_two_sided": 0.3908197984052229,
+      "q_bh_4_tests": 0.3908197984052229
+    },
+    {
+      "head": "MWN",
+      "contrast": "real_minus_shuffle",
+      "values_pp": [
+        0.9968326801443439,
+        0.9939709363237847,
+        0.6592924217143414,
+        0.9977542586628418,
+        0.5642970781110535
+      ],
+      "mean_pp": 0.8424294749912731,
+      "sd_pp": 0.21320633384367815,
+      "ci95_pp": [
+        0.5776988460685646,
+        1.1071601039139816
+      ],
+      "p_two_sided": 0.0009058760282549303,
+      "q_bh_4_tests": 0.0018117520565098606
+    }
+  ],
+  "subgroup_metrics": [
+    {
+      "arm": "BPR",
+      "seed": 0,
+      "seen_acc": 0.6082120550136919,
+      "unseen_acc": 0.6368930299229528,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "GM",
+      "seed": 0,
+      "seen_acc": 0.6046993425843308,
+      "unseen_acc": 0.631428059487547,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "ATT",
+      "seed": 0,
+      "seen_acc": 0.6098837984472273,
+      "unseen_acc": 0.6186167353520874,
+      "seen_shuffle": 0.5984251766612309,
+      "unseen_shuffle": 0.6185988174162336
+    },
+    {
+      "arm": "MWN",
+      "seed": 0,
+      "seen_acc": 0.6109299201050225,
+      "unseen_acc": 0.6050886937824762,
+      "seen_shuffle": 0.6002023014676471,
+      "unseen_shuffle": 0.6083855939795736
+    },
+    {
+      "arm": "BPR",
+      "seed": 1,
+      "seen_acc": 0.5966431802098398,
+      "unseen_acc": 0.6252463716179896,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "GM",
+      "seed": 1,
+      "seen_acc": 0.6178784242536127,
+      "unseen_acc": 0.6313384698082781,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "ATT",
+      "seed": 1,
+      "seen_acc": 0.6204732162087321,
+      "unseen_acc": 0.622827450277728,
+      "seen_shuffle": 0.6030496497543666,
+      "unseen_shuffle": 0.6233873857731589
+    },
+    {
+      "arm": "MWN",
+      "seed": 1,
+      "seen_acc": 0.6073966954862927,
+      "unseen_acc": 0.6375201576778355,
+      "seen_shuffle": 0.5969311200681005,
+      "unseen_shuffle": 0.6367676043719763
+    },
+    {
+      "arm": "BPR",
+      "seed": 2,
+      "seen_acc": 0.6028429894464785,
+      "unseen_acc": 0.6353700053753808,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "GM",
+      "seed": 2,
+      "seen_acc": 0.5970072715711311,
+      "unseen_acc": 0.6469270740010751,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "ATT",
+      "seed": 2,
+      "seen_acc": 0.6040942329979591,
+      "unseen_acc": 0.6327719046765813,
+      "seen_shuffle": 0.5935796847276494,
+      "unseen_shuffle": 0.6345860956817774
+    },
+    {
+      "arm": "MWN",
+      "seed": 2,
+      "seen_acc": 0.5992328441176169,
+      "unseen_acc": 0.6636803440243684,
+      "seen_shuffle": 0.5924397198034932,
+      "unseen_shuffle": 0.6605850206056262
+    },
+    {
+      "arm": "BPR",
+      "seed": 3,
+      "seen_acc": 0.6034275868434817,
+      "unseen_acc": 0.641820462282745,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "GM",
+      "seed": 3,
+      "seen_acc": 0.6173245951406623,
+      "unseen_acc": 0.6532879412291704,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "ATT",
+      "seed": 3,
+      "seen_acc": 0.616965631826713,
+      "unseen_acc": 0.6250671922594517,
+      "seen_shuffle": 0.603858342820221,
+      "unseen_shuffle": 0.6302678731410142
+    },
+    {
+      "arm": "MWN",
+      "seed": 3,
+      "seen_acc": 0.6102017373824395,
+      "unseen_acc": 0.6389535925461387,
+      "seen_shuffle": 0.5999071823431075,
+      "unseen_shuffle": 0.6345144239383623
+    },
+    {
+      "arm": "BPR",
+      "seed": 4,
+      "seen_acc": 0.6092581766714871,
+      "unseen_acc": 0.6316968285253539,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "GM",
+      "seed": 4,
+      "seen_acc": 0.6105042921756254,
+      "unseen_acc": 0.6180791972764738,
+      "seen_shuffle": null,
+      "unseen_shuffle": null
+    },
+    {
+      "arm": "ATT",
+      "seed": 4,
+      "seen_acc": 0.6137349620011692,
+      "unseen_acc": 0.6115391506898405,
+      "seen_shuffle": 0.6029037568074828,
+      "unseen_shuffle": 0.6072522845368213
+    },
+    {
+      "arm": "MWN",
+      "seed": 4,
+      "seen_acc": 0.6077300185635314,
+      "unseen_acc": 0.5963984948933883,
+      "seen_shuffle": 0.6017878937058346,
+      "unseen_shuffle": 0.5959819028847876
+    }
+  ]
+}

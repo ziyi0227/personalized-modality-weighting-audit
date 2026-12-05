@@ -1,0 +1,22 @@
+{
+  "real": {
+    "pair_acc": 0.6046040122618447,
+    "n_pairs": 206168,
+    "correct": 124650,
+    "ties": 865,
+    "training_users": {
+      "pairs": 195006,
+      "pair_acc": 0.6028429894464785
+    },
+    "no_training_users": {
+      "pairs": 11162,
+      "pair_acc": 0.6353700053753808
+    }
+  },
+  "shuffle": [],
+  "arm": "BPR",
+  "seed": 2,
+  "elapsed_seconds": 14.264510154724121,
+  "common_initialization_sha256": "2dea8bd82b4b47088ec9e8ff0678ca88769f8fe3c24e6d7ab69529f5eb8e0bee",
+  "checkpoint_prediction_max_error": 4.76837158203125e-07
+}

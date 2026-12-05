@@ -24,3 +24,16 @@ Thumbs.db
 *.swp
 .idea/
 .vscode/
+
+# CRC scratch output: public results remain immutable.
+/build/
+/runs/
+__pycache__/
+*.pyc
+/experiments/crc2027/*/jobs/
+/experiments/crc2027/*/data/
+/experiments/crc2027/*/inputs/
+/experiments/crc2027/*/preflight/
+/experiments/crc2027/*/tmp/
+/experiments/crc2027/mgcn/upstream/
+/experiments/crc2027/mgcn/code/

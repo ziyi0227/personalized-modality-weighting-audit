@@ -1,0 +1,13 @@
+{
+  "git_commit": "7c35ae22cccf18ebe2abe88f155c3b47b15e2b3b",
+  "current_sha256": "9fcde50830ea6038e8729c25ff78077fa4215845403a98e7d69bdf430ca92678",
+  "git_sha256": "9fcde50830ea6038e8729c25ff78077fa4215845403a98e7d69bdf430ca92678",
+  "pre_migration_sha256": "9fcde50830ea6038e8729c25ff78077fa4215845403a98e7d69bdf430ca92678",
+  "pyc_header": {
+    "flags": 0,
+    "source_mtime": 1784805371,
+    "source_size": 8754,
+    "matches_current_source_metadata": true
+  },
+  "scope": "Three source snapshots agree; old result JSON did not save a runtime code hash."
+}
