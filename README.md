@@ -18,7 +18,9 @@ separates binding dependence from additional recommendation utility. Decoupled
 heads examine shared-representation coupling; signal implants test sensitivity
 to a known user-specific mechanism.
 
-[Final overview (Figure 1)](figs/crc2027/figure1.pdf) · [Editable source](figs/crc2027/figure1.drawio)
+[![Figure 1. Audit overview: different weights, recommendation utility, frozen weight swaps, and a KuaiRand positive control.](figs/crc2027/figure1.png)](figs/crc2027/figure1.pdf)
+
+**Figure 1. Audit overview.** [Vector PDF](figs/crc2027/figure1.pdf) · [Editable source](figs/crc2027/figure1.drawio)
 
 ## Verify the released results
 
@@ -57,6 +59,19 @@ for head definitions, data splits, metrics, sampled-ranking behavior and
 statistical families, and [RESULTS.md](docs/RESULTS.md) for exact source paths.
 
 ## Reproduce experiments and figures
+
+<table>
+  <tr>
+    <th width="50%">Figure 2. Utility and binding dependence</th>
+    <th width="50%">Figure 3. Decoupling and signal implants</th>
+  </tr>
+  <tr>
+    <td valign="top"><a href="figs/crc2027/figure2.pdf"><img src="figs/crc2027/figure2.png" width="420" alt="Figure 2: utility gap real minus GM versus identifiability gap real minus shuffle, normalized by content gain."></a></td>
+    <td valign="top"><a href="figs/crc2027/figure3.pdf"><img src="figs/crc2027/figure3.png" width="420" alt="Figure 3: coupled and decoupled gates on TSV and KuaiRand; TSV signal-implant recovery and shuffle sensitivity."></a></td>
+  </tr>
+</table>
+
+Click any figure to open its final vector PDF.
 
 Download datasets through their original distributions; local preparation is
 outlined in [data/](data). Use separate output directories for new runs. The

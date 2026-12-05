@@ -22,6 +22,8 @@ in diagrams.net. Its images are embedded in the drawio source. Figure 2/3 script
 write into `build/crc2027/figures` by default, preserving the publication exports.
 The scripts preserve the finalized geometry and data; PDF serialization and font
 handling can differ by local renderer. Publication PDFs use outlined fonts.
+The README displays `figs/crc2027/figure1.png` through `figure3.png`, rendered
+directly from these final PDFs at 240 dpi. Each preview links to its vector PDF.
 
 The historical `make_figs.py` and `agg_supp.py` remain for the v1 workflow.
 Their figure/table numbers and three-seed LightGCN section refer to that release.
